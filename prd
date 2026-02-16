@@ -1,0 +1,434 @@
+📄 PRODUCT REQUIREMENTS DOCUMENT (PRD)
+Product Name: CineScope (Working Title)
+
+Version: 1.0
+Author: Product Manager
+Date: 16 Feb 2026
+
+1. Executive Summary
+
+CineScope is a movie discovery and management web platform that enables users to:
+
+🔎 Search for movies
+
+🎬 View posters and trailers
+
+📝 Read summaries and ratings
+
+📊 View metadata (genre, cast, runtime, release date, language)
+
+🔗 Access streaming links
+
+⭐ Rank movies
+
+📂 Create and manage personalized watchlists
+
+The platform will feature a visually immersive UI inspired by cinematic streaming layouts (similar to the sample provided), with hero banners, dark theme UI, billboard-style trailers, and horizontal content rows.
+
+2. Product Vision
+
+To build the ultimate movie discovery and organization platform that combines:
+
+IMDb-level information
+
+Netflix-style visual presentation
+
+Letterboxd-style ranking & lists
+
+Streaming discovery convenience
+
+3. Target Users
+Primary Users
+
+🎥 Movie Enthusiasts
+
+📚 Casual Viewers looking for recommendations
+
+🎓 Students researching films
+
+📱 Streaming platform users wanting centralized discovery
+
+Secondary Users
+
+Content bloggers
+
+Film reviewers
+
+Media journalists
+
+4. Problem Statement
+
+Today, users must:
+
+Search across multiple platforms for:
+
+Posters
+
+Trailers
+
+Ratings
+
+Cast details
+
+Streaming availability
+
+Use separate apps for:
+
+Watchlists
+
+Rankings
+
+Discovery
+
+Manually track what they want to watch
+
+There is no unified, visually immersive, and organized movie search + ranking + watchlist system.
+
+5. Goals & Success Metrics
+Business Goals
+
+Build a scalable movie discovery engine
+
+Drive repeat visits through personalization
+
+Enable high engagement through watchlists & ranking
+
+Success Metrics (KPIs)
+
+DAU/MAU ratio > 30%
+
+Average session duration > 6 minutes
+
+Watchlist creation rate > 40% of users
+
+Movie ranking interaction > 25%
+
+Search success rate > 90%
+
+6. Core Features (MVP)
+6.1 Search Engine
+Functional Requirements
+
+Search by:
+
+Movie Title
+
+Cast
+
+Director
+
+Genre
+
+Language
+
+Release Year
+
+Autocomplete suggestions
+
+Fuzzy matching
+
+Trending searches
+
+6.2 Movie Detail Page
+
+Each movie page must include:
+
+Attribute	Description
+Poster	High resolution image
+Trailer	Embedded video player
+Summary	Short + Expandable Full Summary
+Rating	IMDb / User Rating
+Genre	Multi-tag
+Cast	Top billed actors
+Director	Name
+Runtime	e.g., 2h 25m
+Release Date	Full date
+Day of Release	Friday, etc.
+Language	Primary + Available languages
+Streaming Links	External platform links
+User Rank	Personal ranking option
+Add to Watchlist	Button
+6.3 Watchlist System
+
+Users can:
+
+Create multiple watchlists
+
+“To Watch”
+
+“Favorites”
+
+“Top 2025”
+
+Drag and reorder movies
+
+Rank movies within list
+
+Sort by:
+
+Rating
+
+Release Date
+
+Duration
+
+Alphabetical
+
+6.4 Ranking System
+
+Users can:
+
+Rate movies (1–10 or 1–5 stars)
+
+Create Top 10 lists
+
+Share ranking publicly
+
+See community rankings
+
+6.5 UI/UX Requirements
+Design Theme
+
+Dark Mode (Primary)
+
+Inspired by streaming platforms
+
+Cinematic feel
+
+Immersive hero banner
+
+Homepage Layout
+🎬 Billboard Hero Section
+
+Auto-playing trailer (muted)
+
+Vignette overlay
+
+Gradient effect like provided CSS
+
+Play button
+
+Add to Watchlist
+
+Quick Info
+
+🎞 Content Rows
+
+“Trending Now”
+
+“Top Rated”
+
+“New Releases”
+
+“Top 10 in Your Country”
+
+“Because You Watched…”
+
+Horizontal scroll behavior.
+
+7. Technical Architecture
+7.1 Frontend
+
+React.js or Next.js
+
+Tailwind CSS / Styled Components
+
+Responsive layout
+
+Dynamic hero banner
+
+Video player integration
+
+7.2 Backend
+
+Node.js / Express OR Django
+
+REST API
+
+Authentication (JWT)
+
+User management
+
+7.3 Database
+
+PostgreSQL / MongoDB
+
+Core Tables
+
+Users
+
+id
+
+name
+
+email
+
+password
+
+preferences
+
+Movies
+
+id
+
+title
+
+summary
+
+genre
+
+cast
+
+runtime
+
+release_date
+
+language
+
+trailer_url
+
+poster_url
+
+rating
+
+Watchlists
+
+id
+
+user_id
+
+name
+
+Watchlist_Items
+
+id
+
+watchlist_id
+
+movie_id
+
+ranking_position
+
+8. API Integrations
+
+TMDB API (Movie data)
+
+YouTube API (Trailers)
+
+IMDb API (Ratings)
+
+Streaming availability APIs (JustWatch etc.)
+
+9. User Flow
+Search Flow
+
+User enters query
+
+Autocomplete suggestions
+
+Click result
+
+Movie detail page opens
+
+Add to watchlist / Rank / Watch trailer
+
+Watchlist Flow
+
+Login
+
+Create list
+
+Add movies
+
+Drag to rank
+
+Save
+
+10. Non-Functional Requirements
+
+Page load time < 2.5 seconds
+
+Trailer load time < 1 second buffering
+
+Mobile responsive
+
+99.5% uptime
+
+Secure authentication
+
+SEO optimized pages
+
+11. Future Enhancements
+
+AI-based recommendations
+
+Social sharing
+
+Friends & follow system
+
+Review system
+
+Comments
+
+Mobile App (iOS & Android)
+
+Chrome extension
+
+12. Monetization Strategy
+
+Affiliate links for streaming
+
+Ads (optional)
+
+Premium subscription:
+
+Advanced ranking analytics
+
+Export watchlists
+
+Custom themes
+
+13. Risks & Mitigation
+Risk	Mitigation
+API rate limits	Cache results
+Inaccurate data	Cross-verify APIs
+Copyright issues	Use licensed APIs
+User churn	Gamification & personalization
+14. Timeline (MVP)
+Phase	Duration
+Research	2 weeks
+Design	3 weeks
+Development	8 weeks
+Testing	2 weeks
+Launch	Week 15
+15. Open Questions
+
+Will users require social login?
+
+Should rankings be public by default?
+
+Will we allow user reviews initially?
+
+Which regions to support first?
+
+16. Acceptance Criteria
+
+User can search and find movie
+
+Movie page displays full metadata
+
+User can add movie to watchlist
+
+User can rank movies
+
+Trailer plays without issue
+
+Streaming links redirect properly
+
+Conclusion
+
+CineScope will become a centralized, visually immersive movie discovery and organization platform combining search, ranking, watchlists, and streaming discovery in a Netflix-style interface.
+
+Make sure to make a separate.env file and store the following tmdb api key in it.
+
+VITE_TMDB_API_KEY=0431f0cff720c4dd6df18d42e25c3acb
